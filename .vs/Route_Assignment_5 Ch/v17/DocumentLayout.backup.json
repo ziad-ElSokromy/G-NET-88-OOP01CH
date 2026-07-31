@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Users\\el-bostan\\source\\repos\\Route_Assignment_5 Ch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C39AF2DB-D802-4BC0-BDE9-963D47F228F0}|Route_Assignment_5 Ch\\Route_Assignment_5 Ch.csproj|e:\\users\\el-bostan\\source\\repos\\route_assignment_5 ch\\route_assignment_5 ch\\strusts\\shipment .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C39AF2DB-D802-4BC0-BDE9-963D47F228F0}|Route_Assignment_5 Ch\\Route_Assignment_5 Ch.csproj|solutionrelative:route_assignment_5 ch\\strusts\\shipment .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C39AF2DB-D802-4BC0-BDE9-963D47F228F0}|Route_Assignment_5 Ch\\Route_Assignment_5 Ch.csproj|e:\\users\\el-bostan\\source\\repos\\route_assignment_5 ch\\route_assignment_5 ch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C39AF2DB-D802-4BC0-BDE9-963D47F228F0}|Route_Assignment_5 Ch\\Route_Assignment_5 Ch.csproj|solutionrelative:route_assignment_5 ch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C39AF2DB-D802-4BC0-BDE9-963D47F228F0}|Route_Assignment_5 Ch\\Route_Assignment_5 Ch.csproj|E:\\Users\\el-bostan\\source\\repos\\Route_Assignment_5 Ch\\route_assignment_5 ch\\strusts\\deliveryaddress .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C39AF2DB-D802-4BC0-BDE9-963D47F228F0}|Route_Assignment_5 Ch\\Route_Assignment_5 Ch.csproj|solutionrelative:route_assignment_5 ch\\strusts\\deliveryaddress .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Shipment .cs",
+              "DocumentMoniker": "E:\\Users\\el-bostan\\source\\repos\\Route_Assignment_5 Ch\\Route_Assignment_5 Ch\\Strusts\\Shipment .cs",
+              "RelativeDocumentMoniker": "Route_Assignment_5 Ch\\Strusts\\Shipment .cs",
+              "ToolTip": "E:\\Users\\el-bostan\\source\\repos\\Route_Assignment_5 Ch\\Route_Assignment_5 Ch\\Strusts\\Shipment .cs",
+              "RelativeToolTip": "Route_Assignment_5 Ch\\Strusts\\Shipment .cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAD4vycAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T20:02:52.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryAddress .cs",
+              "DocumentMoniker": "E:\\Users\\el-bostan\\source\\repos\\Route_Assignment_5 Ch\\Route_Assignment_5 Ch\\Strusts\\DeliveryAddress .cs",
+              "RelativeDocumentMoniker": "Route_Assignment_5 Ch\\Strusts\\DeliveryAddress .cs",
+              "ToolTip": "E:\\Users\\el-bostan\\source\\repos\\Route_Assignment_5 Ch\\Route_Assignment_5 Ch\\Strusts\\DeliveryAddress .cs",
+              "RelativeToolTip": "Route_Assignment_5 Ch\\Strusts\\DeliveryAddress .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T19:31:36.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Users\\el-bostan\\source\\repos\\Route_Assignment_5 Ch\\Route_Assignment_5 Ch\\Program.cs",
+              "RelativeDocumentMoniker": "Route_Assignment_5 Ch\\Program.cs",
+              "ToolTip": "E:\\Users\\el-bostan\\source\\repos\\Route_Assignment_5 Ch\\Route_Assignment_5 Ch\\Program.cs",
+              "RelativeToolTip": "Route_Assignment_5 Ch\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA+wCwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T19:28:50.843Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
